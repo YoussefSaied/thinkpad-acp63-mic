@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+*.log
+*.json
+*.raw
+*.wav
+*.local
+local/
